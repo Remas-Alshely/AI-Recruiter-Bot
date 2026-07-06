@@ -838,3 +838,7 @@ streamlit run streamlit_app.py
 
 **Happy Interviewing! 🎉**
 # AI-Recruiter-Bot-
+
+## Author
+
+**Remas Alshely**
